@@ -60,13 +60,15 @@ Pełna treść artykułu znajduje się w pliku: `/tmp/ksef-2026-article.md`
 
 Aby zaimportować przez API, treść musi być w formacie Strapi Blocks (array), a nie Markdown (string).
 
-Użyj poniższego skryptu konwersji (przykładowy - wymaga dopracowania):
+Użyj poniższego skryptu konwersji:
 
 ```bash
-# Najpierw zainstaluj narzędzie do konwersji
-npm install markdown-to-jsx
+# Konwertuj markdown do formatu Strapi Blocks
+cd backend
+node scripts/convert-markdown-to-blocks.js /tmp/ksef-2026-article.md /tmp/ksef-blocks.json
 
-# Następnie użyj skryptu konwersji (TODO - do stworzenia)
+# Wynik zostanie zapisany w /tmp/ksef-blocks.json
+# Możesz też wyświetlić wynik w konsoli (bez drugiego argumentu):
 node scripts/convert-markdown-to-blocks.js /tmp/ksef-2026-article.md
 ```
 
